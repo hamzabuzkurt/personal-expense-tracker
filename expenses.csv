@@ -1,0 +1,12 @@
+date,category,item,amount_pkr,payment_mode
+2026-12-01,Food,Breakfast,250,Cash
+2026-12-02,Transport,Bus Fare,100,Cash
+2026-12-03,Education,Books,1500,Online
+2026-12-04,Shopping,Clothes,2500,Online
+2026-12-05,Food,Lunch,500,Cash
+2026-12-06,Transport,Rickshaw,300,Online
+2026-12-07,Entertainment,Movie,800,Online
+2026-12-08,Food,Dinner,700,Cash
+2026-12-09,Shopping,Shoes,3500,Online
+2026-12-10,Education,Stationery,400,Cash
+2027-01-05,Food,Breakfast,300,Cash2027-01-06,Food,Dinner,600.0,Cash
